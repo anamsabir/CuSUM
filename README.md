@@ -1,2 +1,2 @@
 # CuSUM
-Cumulative Sums for Change for SAR time series
+Cumulative Sums of Change for SAR time series
